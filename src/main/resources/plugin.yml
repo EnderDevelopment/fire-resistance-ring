@@ -1,0 +1,10 @@
+name: FireRingPlugin
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+author: EnderDevelopment
+description: A plugin that creates a fire ring
+api-version: "1.21"
+commands:
+  firering:
+    description: Equip or unequip the fire ring
+    usage: /firering
